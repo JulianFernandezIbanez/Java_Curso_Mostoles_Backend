@@ -1,0 +1,3 @@
+INDEX VERSION 1.134+C:\Users\trepa\OneDrive\Escritorio\Java Curso\Java SE\eclipse-workspace-getting-started\.metadata\.plugins\org.eclipse.jdt.core
+2627294357.index
+3822253009.index
